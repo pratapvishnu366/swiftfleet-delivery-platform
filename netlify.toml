@@ -1,12 +1,11 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
 [build]
-  base = "frontend"
-  publish = "dist"
-  command = "npm run build"
+  publish = "frontend/dist"
+  command = "npm install --prefix frontend && npm run build --prefix frontend"
 
 [build.environment]
-  NODE_VERSION = "20"
+  NODE_VERSION = "22"
 
 # SPA client-side routing fallback for React Router v6
 [[redirects]]
