@@ -1,0 +1,22 @@
+{
+  "name": "crowdsourced-delivery-platform",
+  "version": "1.0.0",
+  "description": "Crowdsourced Delivery Workforce Platform (SwiftFleet) - Unified Mentor Full-Stack MERN Application",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:backend:memory": "USE_IN_MEMORY_DB=true AUTO_SEED=true npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:memory": "concurrently \"npm run dev:backend:memory\" \"npm run dev:frontend\"",
+    "seed": "npm run seed --prefix backend",
+    "test": "npm test --prefix backend",
+    "test:frontend": "npm test --prefix frontend",
+    "test:all": "npm test --prefix backend && npm test --prefix frontend",
+    "build": "npm run build --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
